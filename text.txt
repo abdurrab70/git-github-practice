@@ -1,2 +1,6 @@
 Working directory => Stagging area => local repo. => remote repo
 test-project      => git add       => git commit  => git push
+
+make changes -> git add -> git commit (meaning full message) -> git push
+
+git pull  //update or sync on local repo
