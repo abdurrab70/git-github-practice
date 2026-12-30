@@ -1,3 +1,4 @@
 test branch
 
 test and push feature2 branch
+added feature3 branch to test and solve merge conflict
