@@ -1,4 +1,4 @@
 test branch
 
 test and push feature2 branch
-change master branch and test git conflict
+added feature3 branch to test and solve merge conflict
